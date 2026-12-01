@@ -1,0 +1,5 @@
+.git
+README.md
+deploy.py
+__pycache__/
+*.pyc
